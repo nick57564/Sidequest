@@ -1,0 +1,86 @@
+/* Reset-ish */
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body {
+  margin: 0;
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+  background: #0b1220;
+  color: #e6e8ee;
+  line-height: 1.6;
+}
+
+/* Fun background */
+.bg-gradient {
+  position: fixed;
+  inset: 0;
+  background: radial-gradient(1200px 500px at 10% 10%, rgba(79, 70, 229, .25), transparent 60%),
+              radial-gradient(1200px 500px at 90% 90%, rgba(16, 185, 129, .2), transparent 60%),
+              linear-gradient(180deg, #0b1220 0%, #0b1220 100%);
+  filter: saturate(120%) blur(0.5px);
+  z-index: -1;
+}
+
+/* Layout shell */
+.shell {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 48px 24px 72px;
+}
+
+.hero {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.hero h1 {
+  font-size: clamp(28px, 4vw, 48px);
+  margin: 0 0 8px;
+  letter-spacing: -0.02em;
+}
+
+.hero p {
+  margin: 0;
+  opacity: 0.85;
+}
+
+/* Buttons stacked */
+.buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-top: 28px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px 20px;
+  border-radius: 16px;
+  text-decoration: none;
+  color: #0b1220;
+  background: #e6e8ee;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  box-shadow: 0 6px 20px rgba(0,0,0,.25), inset 0 -2px 0 rgba(0,0,0,.15);
+  transform: translateY(0);
+  transition: transform .12s ease, box-shadow .12s ease, filter .12s ease, background .12s ease;
+  will-change: transform, filter;
+  width: 100%;
+  font-size: 1.1rem;
+}
+
+.btn:hover { 
+  transform: translateY(-2px);
+  box-shadow: 0 10px 28px rgba(0,0,0,.35), inset 0 -2px 0 rgba(0,0,0,.12);
+  filter: brightness(1.02);
+}
+
+.btn:active {
+  transform: translateY(0px) scale(0.99);
+}
+
+/* Individual vibes */
+.btn.easy      { background: #34d399; }
+.btn.hard      { background: #f59e0b; }
+.btn.very-hard { background: #ef4444; color: #fff; }

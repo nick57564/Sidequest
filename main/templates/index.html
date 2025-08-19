@@ -1,0 +1,25 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Choose Difficulty</title>
+  <link rel="stylesheet" href="{% static 'css/styles.css' %}">
+</head>
+<body>
+  <div class="bg-gradient"></div>
+  <main class="shell">
+    <header class="hero">
+      <h1>Pick Your Challenge</h1>
+      <p>Three buttons. Three moods. Choose wisely.</p>
+    </header>
+
+    <section class="buttons">
+      <a class="btn easy" href="{% url 'easy' %}">Easy</a>
+      <a class="btn hard" href="{% url 'hard' %}">Hard</a>
+      <a class="btn very-hard" href="{% url 'very_hard' %}">Very&nbsp;Hard</a>
+    </section>
+  </main>
+</body>
+</html>
